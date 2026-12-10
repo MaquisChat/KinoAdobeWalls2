@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="790" viewBox="0 0 1140 790" role="img" aria-labelledby="t d">
+<title id="t">The spring 1874 trading post at Adobe Walls</title>
+<desc id="d">A diagram of relative positions based on Billy Dixon’s account. From north to south came Myers and Leonard with a fenced yard, the blacksmith, the saloon and Rath and Wright. Open valley lay to the east.</desc>
+<defs>
+ <pattern id="picket" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#d0ac7a"/><path d="M0 0V8" stroke="#896642" stroke-width="2"/></pattern>
+ <pattern id="sod" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" fill="#b66240"/><path d="M0 0H16M0 5H16M6 0V5M13 5V10" fill="none" stroke="#efbc91" stroke-width="1"/></pattern>
+ <style>text{font-family:Arial,sans-serif;fill:#292e26}.cap{font-size:15px;font-weight:700;letter-spacing:2.3px;fill:#8c442c}.head{font:700 40px Georgia,serif}.label{font-size:21px;font-weight:bold}.sub{font-size:17px;fill:#3e514d}.sm{font-size:15px;fill:#40594f}.wire{stroke:#747664;stroke-width:1.5;fill:none}.house{stroke:#573e2b;stroke-width:2.5}</style>
+</defs>
+<rect width="1140" height="790" fill="#faf6ec"/>
+<text x="48" y="43" class="cap">ADOBE WALLS   /   HUTCHINSON COUNTY, TEXAS</text>
+<text x="46" y="98" class="head">The trading post in spring 1874</text>
+<text x="1091" y="94" text-anchor="end" class="cap">SCHEMATIC · NO SCALE</text>
+<path d="M48 122H1092M48 675H1092" stroke="#b3a58b"/>
+<path d="M895 143H1092V652H895Z" fill="#e4eadb"/>
+<path d="M1018 143q-29 56 -4 115t1 114t-6 135t14 145" stroke="#8ba9a6" fill="none" stroke-width="5"/>
+<text x="913" y="185" class="cap">EAST →</text>
+<text x="912" y="302" class="label">Open</text><text x="912" y="329" class="label">valley</text>
+<text x="1042" y="202" class="sm" transform="rotate(90 1042 202)">Adobe Walls Creek · fringe of trees</text>
+<text x="913" y="593" class="sm">Bluff beyond</text><text x="913" y="615" class="sm">the creek →</text>
+<text x="54" y="176" class="cap">NORTH</text><path d="M85 239V192m-8 13 8-14 8 14" stroke="#8c442c" stroke-width="2" fill="none"/>
+<rect x="172" y="176" width="294" height="160" fill="#f1e8d5" stroke="#70543a" stroke-width="5" stroke-dasharray="4 3"/>
+<text x="192" y="215" class="sub">Fenced yard</text>
+<rect x="397" y="176" width="69" height="107" class="house" fill="url(#picket)"/>
+<path d="M467 220H519" class="wire"/>
+<text x="534" y="208" class="label">Myers &amp; Leonard</text>
+<text x="534" y="235" class="sub">Store at the northeast corner</text>
+<text x="534" y="258" class="sub">of the cottonwood enclosure</text>
+<circle cx="323" cy="264" r="8" fill="#769b9b" stroke="#425f60" stroke-width="2"/>
+<text x="307" y="269" class="sm" text-anchor="end">Well</text>
+<rect x="173" y="292" width="91" height="44" class="house" fill="#ead1ab"/>
+<text x="219" y="319" class="sm" text-anchor="middle">Mess hall</text>
+<rect x="406" y="372" width="60" height="54" class="house" fill="url(#picket)"/>
+<path d="M467 399H519" class="wire"/>
+<text x="534" y="393" class="label">O’Keefe’s blacksmith shop</text>
+<text x="534" y="418" class="sub">Wagon repairs and ironwork</text>
+<rect x="385" y="451" width="81" height="86" class="house" fill="url(#sod)"/>
+<path d="M467 489H519" class="wire"/>
+<text x="534" y="483" class="label">Hanrahan’s saloon</text>
+<text x="534" y="508" class="sub">Sod walls and an earth roof</text>
+<rect x="385" y="571" width="81" height="72" class="house" fill="url(#sod)"/>
+<path d="M467 601H519" class="wire"/>
+<text x="534" y="596" class="label">Rath &amp; Wright</text>
+<text x="534" y="621" class="sub">Store with restaurant at the rear</text>
+<path d="M288 597h54v22h-54z" fill="#8e6844" rx="3"/>
+<path d="M284 604h60m-60 8h60" stroke="#f2dec2" stroke-width="2"/>
+<text x="273" y="613" text-anchor="end" class="sub">Stacked hides</text>
+<text x="51" y="644" class="cap">SOUTH</text>
+<text x="48" y="711" class="sub">Position and order follow Dixon’s recollections in chapters VII–VIII of his 1914 account. Symbols indicate uses.</text>
+<text x="48" y="738" class="sub">Building sizes, spacing and the creek line are illustrative. The earlier Fort Adobe lay farther south, outside this view.</text>
+<text x="48" y="766" class="cap">MODERN INTERPRETATION   /   COMPARE THE ARCHAEOLOGICAL EVIDENCE IN B04</text>
+</svg>
